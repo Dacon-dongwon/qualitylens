@@ -211,7 +211,7 @@ CLAUDE.md `skills/git-workflow/` 규칙 + GitHub MCP 활용.
 | commit | HEREDOC + Co-Authored-By + 한국어 메시지 |
 | push | `git push -u origin claude/youthful-mcnulty-4f813e` |
 | PR | **GitHub MCP** `mcp__github__create_pull_request` (base=main, 한국어 title·body) |
-| auto merge | **1차**: GitHub MCP `mcp__github__merge_pull_request` (CI 통과 후). **폴백**: `gh pr merge --auto --squash` (MCP 미가용 시) |
+| merge | **에이전트는 머지하지 않는다** (2026-07-28 정책 변경). PR 생성 후 정지·보고하고 소유자가 GitHub 웹에서 Squash and Merge로 직접 수행한다. `gh pr merge`·`mcp__github__merge_pull_request` 모두 사용 금지 |
 
 ### 구현 시점 sub-PR 분할 (writing-plans에서 확정)
 
