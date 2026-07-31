@@ -341,8 +341,9 @@ git add <specific files>
 git commit -m "feat(p-b/PR-{n}): ..."
 git push origin <branch>
 gh pr create --title "..." --body "..."
-# auto-merge: PR-Description 본문에 10단계 체크리스트 통과 + V1~V8 해당 항목 통과 명시
-gh pr merge --squash --auto
+# 여기서 정지. PR 본문에 10단계 체크리스트 + V1~V8 해당 항목 통과를 명시하고
+# 소유자에게 PR 링크를 보고한다. 머지는 소유자가 GitHub 웹에서 직접 수행한다.
+# (2026-07-28 정책 변경 — gh pr merge는 --auto/--admin 포함 전부 금지)
 ```
 
 **브랜치 이름 규칙**: `claude/p-b-pr-{n}-{short-slug}` (예: `claude/p-b-pr-1-dummy-artifacts`)
